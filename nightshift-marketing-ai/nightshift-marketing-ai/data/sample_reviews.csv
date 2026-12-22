@@ -1,0 +1,37 @@
+brand,review,need,sentiment
+Our brand,Great serum but nobody tells you if it goes before or after moisturiser.,guidance,negative
+Our brand,I used it with my exfoliant on the same night. Wish the box had warned me.,guidance,negative
+Our brand,Too many bottles in the range. Which one goes first?,guidance,negative
+Our brand,How many nights a week should I use this? No idea and no answer on the page.,guidance,negative
+Our brand,Very fair price for what you get.,price,positive
+Our brand,"Affordable, and the percentage is printed on the front. Love that.",price,positive
+Our brand,Fine lines around my eyes look softer after two months.,results,positive
+Our brand,Skin looks brighter. Will buy again.,results,positive
+Our brand,"Used it for six weeks, no change at all.",results,negative
+Our brand,"Light, absorbs in seconds, not sticky.",texture,positive
+Our brand,My cheeks peeled and stayed red for a week.,irritation,negative
+Our brand,The dropper stopped working after ten days.,packaging,negative
+Rival A,Pretty bottle but the instructions just say apply at night. Every night? With what?,guidance,negative
+Rival A,Confusing. Three serums and no order given.,guidance,negative
+Rival A,Did not know I could not mix this with vitamin C until I read a blog.,guidance,negative
+Rival A,Bottle leaked all over the parcel.,packaging,negative
+Rival A,Cap was cracked when I opened it.,packaging,negative
+Rival A,"The pump broke in a week, half the serum is stuck inside.",packaging,negative
+Rival A,Smells lovely and feels like water on skin.,texture,positive
+Rival A,Leaves a greasy film and my sunscreen pills over it.,texture,negative
+Rival A,Dark spots are lighter. Happy.,results,positive
+Rival A,Costs too much for 20 ml.,price,negative
+Rival A,"Okay product, nothing special.",other,neutral
+Rival A,Gentle on my sensitive skin.,irritation,positive
+Rival B,The routine card helped me start slowly. Clear steps.,guidance,positive
+Rival B,Says use in a routine but does not explain what to skip on retinol nights.,guidance,negative
+Rival B,Kaunsa serum pehle lagana hai? Kuch samajh nahi aaya.,guidance,negative
+Rival B,Burning sensation from the first use.,irritation,negative
+Rival B,"Broke out badly, had to stop.",irritation,negative
+Rival B,Stings a lot around the nose.,irritation,negative
+Rival B,My skin got dry and flaky within days.,irritation,negative
+Rival B,Visible glow in three weeks.,results,positive
+Rival B,No difference after a full bottle.,results,negative
+Rival B,Good value in the sale.,price,positive
+Rival B,Arrived late but works fine.,delivery,neutral
+Rival B,Thick and sticky in humid weather.,texture,negative
